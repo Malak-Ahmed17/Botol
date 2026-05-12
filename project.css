@@ -1,0 +1,746 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Familjen Grotesk", Arial, sans-serif;
+}
+
+body {
+  background: white;
+}
+
+button {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  border-radius: 20px;
+  border: none;
+  padding: 8px 16px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Navbar */
+
+header {
+  width: 100%;
+  padding: 20px 80px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+}
+
+.logo img {
+  width: 120px;
+  height: auto;
+  display: block;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.links a {
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  width: 196px;
+  height: 49px;
+  font-size: 20px;
+}
+
+/* Hero */
+
+.hero {
+  min-height: 85vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  z-index: 2;
+  position: relative;
+  text-align: center;
+}
+
+.hero h1 {
+  font-weight: 600;
+  font-size: 96px;
+  letter-spacing: 2px;
+  line-height: 100px;
+}
+
+.hero p {
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1;
+  margin-top: 15px;
+}
+
+.hero-btn {
+  padding: 12px 36px;
+  margin-top: 25px;
+  width: 193px;
+  height: 49px;
+  font-size: 17px;
+}
+
+.circle {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  border: 4px solid #00c6ff;
+}
+
+.left,
+.right {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  border-radius: 50%;
+  position: absolute;
+  bottom: -70px;
+  width: 199px;
+  height: 199px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left {
+  left: 10%;
+}
+
+.right {
+  right: 10%;
+}
+
+.left img,
+.right img {
+  max-height: 240px;
+  object-fit: contain;
+}
+
+/* Bottles List */
+
+.bottels-list {
+  width: 100%;
+  min-height: 100vh;
+  margin-top: 200px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.left-page,
+.right-page {
+  width: 50%;
+}
+
+.left-page img {
+  width: 100%;
+  height: 860px;
+  object-fit: cover;
+  display: block;
+}
+
+.center {
+  position: absolute;
+  top: 26%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.center img {
+  max-width: 320px;
+}
+
+.right-page {
+  background-color: #20292c;
+  height: 860px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 90px;
+  gap: 45px;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+  font-size: 18px;
+  margin-left: 100px;
+}
+
+.list img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.list h2 {
+  font-size: 26px;
+  font-weight: 500;
+}
+.list:nth-child(1) h2::after {
+  content: "Vacuum Bottles";
+}
+
+.list:nth-child(2) h2::after {
+  content: "Fridge Bottles & Jugs";
+}
+
+.list:nth-child(3) h2::after {
+  content: "Borosilicate Bottles";
+}
+
+.list:nth-child(4) h2::after {
+  content: "Kettles";
+}
+
+/* Hydration Section */
+
+.hydrat {
+  margin-top: 100px;
+  padding: 0 80px 80px;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.text h1 {
+  font-size: 60px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.text p {
+  font-size: 18px;
+  margin-top: 8px;
+}
+.view-more button {
+  width: 177px;
+  height: 49px;
+  font-size: 20px;
+}
+
+.head-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.product-card {
+  text-align: left;
+}
+
+.head-content img {
+  width: 100%;
+  margin-bottom: 15px;
+  border-radius: 24px;
+}
+
+.head-content p {
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+.product-card button {
+  width: 190px;
+  height: 49px;
+  font-size: 20px;
+}
+/* About */
+.about {
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url(back.png);
+  height: 100vh;
+  padding: 16px 8px;
+  color: white;
+  gap: 100px;
+}
+.left-about {
+  width: 42%;
+  height: 480px;
+  padding: 16px 80px;
+}
+.left-about h1 {
+  font-size: 60px;
+}
+.left-about h3 {
+  font-size: 24px;
+  font-weight: 400;
+  text-transform: uppercase;
+  margin-top: 20px;
+}
+.left-about p {
+  font-size: 20px;
+  font-weight: 300;
+  margin-top: 50px;
+  line-height: 1.5;
+}
+.left-about button {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 12px;
+  width: 190px;
+  height: 49px;
+  border-radius: 100px;
+}
+
+.right-about {
+  width: 48%;
+  height: 480px;
+  padding: 16px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.about-card {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  max-width: fit-content;
+  padding: 16px 35px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 24px;
+height: 128px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+
+  color: white;
+}
+
+.about-card span {
+  font-size: 60px;
+  font-weight: 600;
+}
+
+.about-card p {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+/* FAQ */
+
+.faq {
+  background: #f1f2f3;
+  padding: 80px 0;
+  margin-top: 50px;
+}
+
+.faq-box {
+  width: 982px;
+  max-width: 90%;
+  margin: auto;
+  background: white;
+  border-radius: 18px;
+}
+
+.faq-item {
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 35px 45px;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.faq-number {
+  font-size: 40px;
+  font-weight: 700;
+  color: #9b9b9b;
+}
+
+.faq-text {
+  flex: 1;
+}
+
+.faq-text h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1d1d1d;
+}
+
+.faq-text p {
+  margin-top: 22px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  max-width: 720px;
+}
+
+.faq-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: #f1f2f3;
+  color: black;
+  font-size: 22px;
+  cursor: pointer;
+ align-items: center;
+}
+
+.faq-item.active .faq-btn {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+}
+
+/* contact */
+.contact {
+  background: #ffffff;
+  padding: 100px 0;
+}
+
+.contact-box {
+  width: 1150px;
+  max-width: 90%;
+  margin: auto;
+  border-radius: 20px;
+ 
+
+  background: linear-gradient(80deg, #3a3a3a, #0f0f0f);
+  padding: 80px 60px;
+
+  display: flex;
+  justify-content: center;
+}
+
+.contact-content {
+  width: 500px;
+  color: white;
+  margin-left: 500px;
+}
+
+.contact-content h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.contact-content p {
+  font-size: 13px;
+  color: #cfcfcf;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #ddd;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: white;
+  outline: none;
+  font-size: 13px;
+}
+
+.input-group textarea {
+  height: 100px;
+  resize: none;
+}
+
+
+
+.contact-content button {
+  margin-top: 20px;
+  padding: 12px 28px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* footer */
+
+.footer {
+  background: linear-gradient(to right, #2a2a2a, #0f0f0f);
+  color: white;
+}
+
+
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 50px 80px;
+}
+
+
+
+.footer-logo {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+ 
+}
+
+.socials {
+  display: flex;
+  gap: 10px;
+}
+
+.socials span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #3a3a3a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+
+
+.footer-right {
+  text-align: right;
+}
+
+.footer-links {
+  display: flex;
+  gap: 30px;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #ddd;
+  font-size: 14px;
+}
+
+.footer-links.small a {
+  font-size: 13px;
+  color: #aaa;
+}
+
+
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px;
+  background: #3a3a3a;
+  font-size: 12px;
+  color: #ccc;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  header {
+    padding: 20px 35px;
+  }
+
+  .links {
+    gap: 18px;
+  }
+
+  .hero h1 {
+    font-size: 68px;
+    line-height: 72px;
+  }
+
+  .hero p {
+    font-size: 24px;
+  }
+
+  .circle {
+    width: 470px;
+    height: 470px;
+  }
+
+  .left,
+  .right {
+    width: 150px;
+    height: 150px;
+  }
+
+  .left img,
+  .right img {
+    max-height: 190px;
+  }
+
+  .bottels-list {
+    margin-top: 130px;
+  }
+
+  .right-page {
+    padding-left: 30px;
+  }
+
+  .list {
+    margin-left: 50px;
+  }
+
+  .center img {
+    max-width: 260px;
+  }
+
+  .hydrat {
+    padding: 0 35px 70px;
+  }
+
+  .head-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  header {
+    padding: 18px 20px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-btn {
+    padding: 8px 14px;
+  }
+
+  .hero {
+    min-height: 75vh;
+    padding: 40px 20px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+    line-height: 46px;
+  }
+
+  .hero p {
+    font-size: 20px;
+  }
+
+  .circle {
+    width: 310px;
+    height: 310px;
+  }
+
+  .left,
+  .right {
+    width: 105px;
+    height: 105px;
+    bottom: -35px;
+  }
+
+  .left {
+    left: 5%;
+  }
+
+  .right {
+    right: 5%;
+  }
+
+  .left img,
+  .right img {
+    max-height: 140px;
+  }
+
+  .bottels-list {
+    flex-direction: column;
+    margin-top: 90px;
+  }
+
+  .left-page,
+  .right-page {
+    width: 100%;
+  }
+
+  .left-page img {
+    height: 420px;
+  }
+
+  .right-page {
+    height: auto;
+    padding: 60px 25px;
+  }
+
+  .list {
+    margin-left: 0;
+  }
+
+  .list h2 {
+    font-size: 22px;
+  }
+
+  .center {
+    display: none;
+  }
+
+  .hydrat {
+    padding: 0 20px 60px;
+  }
+
+  .head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .text h1 {
+    font-size: 42px;
+  }
+
+  .head-content {
+    grid-template-columns: 1fr;
+  }
+}
